@@ -46,7 +46,7 @@ const nextConfig = {
             {
                 source: "/resume",
                 destination:
-                    "https://drive.google.com/file/d/119qxsa8T4019T6nslG9cNA6hfeCtcbir/view",
+                    "https://drive.google.com/file/d/17U6IP8dB6WPU1plavE6UCK_TkZ20Zmvj/view?usp=sharing",
                 permanent: true
             },
             {
